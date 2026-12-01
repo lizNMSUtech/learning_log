@@ -25,7 +25,7 @@ SECRET_KEY = "django-insecure-==gi#795iv0ft%!+6%9i2=^(wbd7668r+4hf!8972fm0d4y1gh
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'liznmsutech.pythonanywhere.com']
 
 
 # Application definition
@@ -33,7 +33,7 @@ ALLOWED_HOSTS = []
 INSTALLED_APPS = [
     # My apps. 
     'learning_logs',
-    
+
     "django.contrib.admin",
     "django.contrib.auth",
     "django.contrib.contenttypes",
